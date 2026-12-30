@@ -1,23 +1,20 @@
 manifestVersion: 1
-id: sparkles-hello-world
-name: Hello World
-tagline: Replace this tagline with your app's tagline
-icon: https://svgur.com/i/mvA.svg
+id: i2p
+name: i2p
+tagline: Privacy. Security. Freedom.
+icon: https://i2p.net/images/i2plogo_lightmode.svg
 category: Development
 version: "1.0.0"
-port: 4000
+port: 7657
 description: >-
-  Add your app's description here.
+  I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely communicate. All data is wrapped with several layers of encryption, and the network is both distributed and dynamic, with no trusted parties.
 
-
-  You can also add newlines!
-
-developer: Umbrel
-website: https://umbrel.com
+developer: 
+website: https://i2p.net/en/
 submitter: Umbrel
-submission: https://github.com/getumbrel/umbrel-hello-world-app
-repo: https://github.com/getumbrel/umbrel-hello-world-app
-support: https://github.com/getumbrel/umbrel-hello-world-app/issues
+submission: https://github.com/i2p/i2p.i2p
+repo: https://github.com/i2p/i2p.i2p
+support: https://github.com/i2p/i2p.i2p
 gallery:
   - https://i.imgur.com/yyVG0Jb.jpeg
   - https://i.imgur.com/yyVG0Jb.jpeg

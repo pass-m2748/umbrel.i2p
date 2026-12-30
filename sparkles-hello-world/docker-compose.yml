@@ -1,14 +1,23 @@
-version: "3.7"
-
 services:
-
-  app_proxy:
+  i2p:
+    image: geti2p/i2p:latest
+    restart: on-failure:3
     environment:
-      # The format here is: <app-id>_<docker-service-name>_1
-      APP_HOST: sparkles-hello-world_server_1
-      APP_PORT: 3000
-    
-  server:
-    image: getumbrel/community-app-store-hello-world:latest
-    user: "1000:1000"
-    init: true
+      - JVM_XMX=512m
+      - EXT_PORT=12345
+    volumes:
+      - ./i2pconfig:/i2p/.i2p
+      - ./i2ptorrents:/i2psnark
+    ports:
+      - "127.0.0.1:4444:4444"   # HTTP Proxy
+      - "127.0.0.1:4445:4445"   # HTTPS Proxy
+      - "127.0.0.1:6668:6668"   # IRC Proxy
+      - "127.0.0.1:7654:7654"   # I2CP Protocol
+      - "127.0.0.1:7656:7656"   # SAM Bridge
+      - "127.0.0.1:7657:7657"   # Router Console
+      - "127.0.0.1:7658:7658"   # I2P Site (eepsite)
+      - "127.0.0.1:7659:7659"   # SMTP Proxy
+      - "127.0.0.1:7660:7660"   # POP3 Proxy
+      - "127.0.0.1:7670:7670"   # I2P Git Repositories SSH Access
+      - "12345:12345"           # I2NP TCP
+      - "12345:12345/udp"       # I2NP UDP

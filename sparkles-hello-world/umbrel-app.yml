@@ -9,18 +9,18 @@ port: 7657
 description: >-
   I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely communicate. All data is wrapped with several layers of encryption, and the network is both distributed and dynamic, with no trusted parties.
 
-developer: 
+developer: i2p
 website: https://i2p.net/en/
-submitter: Umbrel
+submitter: pass-m
 submission: https://github.com/i2p/i2p.i2p
 repo: https://github.com/i2p/i2p.i2p
 support: https://github.com/i2p/i2p.i2p
 gallery:
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
+  - 
+  - 
+  - 
 releaseNotes: >-
-  Add what's new in the latest version of your app here.
+  I2P 2.14.1 is released with a fix for a serious bug affecting connectivity. The outbound NTCP2-PQ handshake did not account for the larger PQ key sizes and would always fail. The fix will improve connection reliability and netdb stability, especially for lower-bandwidth, non-floodfill routers.
 dependencies: []
 path: ""
 defaultUsername: ""
